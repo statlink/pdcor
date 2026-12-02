@@ -57,9 +57,8 @@ distance matrices. No memory is allocated per observation and the observations
 are processed in parallel when ncores > 1. The results agree with those of
 \code{cdcor} of the package \bold{cdcsis}, but the computations are considerably faster.
 
-\bold{We saw the C++ code of \bold{cdcsis}, but re-wrote it from scratch
-and provide a faster implementation.
-We kept the output the same.}
+We saw the C++ code of \bold{cdcsis}, but re-wrote it from scratch and provide
+a faster implementation. We kept the output the same.
 }
 
 \value{

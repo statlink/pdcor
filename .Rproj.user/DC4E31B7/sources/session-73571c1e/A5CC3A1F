@@ -1,26 +1,26 @@
 {
-    "id": "03DA4FFD",
-    "path": "~/GitHub/pdcor/man/cdcor.Rd",
-    "project_path": "man/cdcor.Rd",
+    "id": "A5CC3A1F",
+    "path": "~/GitHub/pdcor/man/cdcov.test.Rd",
+    "project_path": "man/cdcov.test.Rd",
     "type": "r_doc",
     "hash": "0",
     "contents": "",
     "dirty": false,
-    "created": 1796234205160.0,
+    "created": 1796234205917.0,
     "source_on_save": false,
-    "relative_order": 1,
+    "relative_order": 2,
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "85,75",
-        "scrollLine": "66"
+        "cursorPosition": "65,0",
+        "scrollLine": "57"
     },
     "folds": "",
-    "lastKnownWriteTime": 1796234667,
+    "lastKnownWriteTime": 1796236007,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796234667717,
+    "last_content_update": 1796236007537,
     "read_only": false,
     "read_only_alternatives": []
 }

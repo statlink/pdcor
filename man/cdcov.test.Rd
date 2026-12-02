@@ -61,9 +61,10 @@ The bootstrap samples are generated with R's random number generator,
 so use \code{\link{set.seed}} for reproducible p-values. The results do not
 depend on the number of cores.
 
-\bold{We saw the C++ code of \bold{cdcsis}, but re-wrote it from scratch
-and provide a faster implementation. We kept the output the same.}
+We saw the C++ code of \bold{cdcsis}, but re-wrote it from scratch
+and provide a faster implementation. We kept the output the same.
 }
+
 
 \value{
 A vector with the conditional distance covariance test statistic and the local
