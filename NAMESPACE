@@ -1,4 +1,5 @@
-#useDynLib(fsn, .registration = TRUE)
+useDynLib(pdcor, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
 
 #importFrom("dcov", dcor, mdcor)
 #importFrom("Rfast", dcor, pdcor)
@@ -6,4 +7,3 @@ importFrom("rangen", Sample.int)
 importFrom("stats", pchisq)
 
 exportPattern("^[[:alpha:]]+")
-exportPattern("^[^\\.]")
