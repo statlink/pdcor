@@ -1,4 +1,4 @@
-\name{Many pPartial distance correlations}
+\name{Many Partial distance correlations}
 \alias{mpdcor}
 \title{
 Many partial distance correlations
